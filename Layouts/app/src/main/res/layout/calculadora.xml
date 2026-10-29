@@ -32,6 +32,8 @@
         android:layout_columnWeight="1"
         android:layout_rowWeight="1"
         android:text="2"
+        android:textColor="#263746"
+        android:backgroundTint="#DCE6EC"
         android:textSize="20sp" />
     <Button
         android:id="@+id/btn3"
@@ -48,6 +50,8 @@
         android:layout_columnWeight="1"
         android:layout_rowWeight="1"
         android:text="/"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2A9D8F"
         android:textSize="20sp" />
     <Button
         android:id="@+id/btn4"
@@ -56,6 +60,8 @@
         android:layout_columnWeight="1"
         android:layout_rowWeight="1"
         android:text="4"
+        android:textColor="#263746"
+        android:backgroundTint="#DCE6EC"
         android:textSize="20sp" />
     <Button
         android:id="@+id/btn5"
@@ -72,6 +78,8 @@
         android:layout_columnWeight="1"
         android:layout_rowWeight="1"
         android:text="6"
+        android:textColor="#263746"
+        android:backgroundTint="#DCE6EC"
         android:textSize="20sp" />
     <Button
         android:id="@+id/btnMultiplicar"
@@ -80,6 +88,8 @@
         android:layout_columnWeight="1"
         android:layout_rowWeight="1"
         android:text="*"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2A9D8F"
         android:textSize="20sp" />
     <Button
         android:id="@+id/btn7"
@@ -96,6 +106,8 @@
         android:layout_columnWeight="1"
         android:layout_rowWeight="1"
         android:text="8"
+        android:textColor="#263746"
+        android:backgroundTint="#DCE6EC"
         android:textSize="20sp" />
     <Button
         android:id="@+id/btn9"
@@ -112,6 +124,8 @@
         android:layout_columnWeight="1"
         android:layout_rowWeight="1"
         android:text="-"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2A9D8F"
         android:textSize="20sp" />
     <Button
         android:id="@+id/btn0"
@@ -120,6 +134,8 @@
         android:layout_columnWeight="1"
         android:layout_rowWeight="1"
         android:text="0"
+        android:textColor="#263746"
+        android:backgroundTint="#DCE6EC"
         android:textSize="20sp" />
     <Button
         android:id="@+id/btnPunto"
@@ -136,6 +152,8 @@
         android:layout_columnWeight="1"
         android:layout_rowWeight="1"
         android:text="="
+        android:textColor="#263746"
+        android:backgroundTint="#E9C46A"
         android:textSize="20sp" />
     <Button
         android:id="@+id/btnSumar"
@@ -144,5 +162,27 @@
         android:layout_columnWeight="1"
         android:layout_rowWeight="1"
         android:text="+"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2A9D8F"
+        android:textSize="20sp" />
+    <Button
+        android:id="@+id/btnAC"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_columnWeight="1"
+        android:layout_rowWeight="1"
+        android:text="AC"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#E76F51"
+        android:textSize="20sp" />
+    <Button
+        android:id="@+id/btnC"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_columnWeight="1"
+        android:layout_rowWeight="1"
+        android:text="C"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#E76F51"
         android:textSize="20sp" />
 </GridLayout>
