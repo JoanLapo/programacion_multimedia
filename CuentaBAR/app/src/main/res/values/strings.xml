@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Cuenta del Bar</string>
+
+    <string name="titulo">Cuenta del Bar</string>
+    <string name="total_cuenta">Total de la cuenta:</string>
+    <string name="introducir_cuenta">Introduce el importe</string>
+
+    <string name="incluir_propina">Incluir propina</string>
+    <string name="porcentaje_inicial">Propina: 10%</string>
+    <string name="porcentaje">Propina: %1$d%%</string>
+
+    <string name="metodo_pago">Método de pago:</string>
+    <string name="efectivo">Efectivo</string>
+    <string name="tarjeta">Tarjeta</string>
+
+    <string name="valoracion">Valora el servicio:</string>
+    <string name="calcular">CALCULAR TOTAL</string>
+
+    <string name="resultado_vacio">Aquí aparecerá el resultado.</string>
+
+    <string name="error_vacio">Falta introducir el valor de la cuenta.</string>
+    <string name="error_numero">Introduce un número válido.</string>
+    <string name="error_cuenta">La cuenta debe ser mayor que cero.</string>
+
+    <string name="resultado">Cuenta: %1$s €\nPorcentaje de propina: %2$d%%\nPropina: %3$s €\nTotal a pagar: %4$s €\nMétodo de pago: %5$s\nValoración del servicio: %6$.1f estrellas</string>
+</resources>
