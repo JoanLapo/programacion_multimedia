@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Lista de la compra</string>
+    <string name="titulo">Mi lista de la compra</string>
+    <string name="nombre_articulo">Nombre del artículo</string>
+    <string name="cantidad_articulo">Cantidad</string>
+    <string name="agregar">Añadir</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="cantidad">Cantidad: %1$d</string>
+    <string name="fruta">Fruta</string>
+    <string name="verdura">Verdura</string>
+    <string name="bebida">Bebidas</string>
+    <string name="pan">Pan</string>
+    <string name="otros">Otros</string>
+    <string name="completar_campos">Completa todos los campos</string>
+    <string name="cantidad_incorrecta">La cantidad debe ser mayor que cero</string>
+    <string name="opciones">Opciones</string>
+    <string name="imagen_articulo">Imagen del artículo</string>
+    <string name="imagen_categoria">Imagen de categoría</string>
+</resources>
